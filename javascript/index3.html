@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>JavaScript JS DOM</h1>
+    </header>
+    <main id="principal">
+
+    </main>
+    <script>
+        let principal = document.getElementById("principal");
+        principal.innerHTML="<h2>Esto fue agregado con JS</h2>";
+        principal.innerHTML += "<p>Esto es un párrafo</h2>";
+        let suma = 6+6;
+        let resta = 10-4;
+        let multiplicacion = 9*2;
+        let division = 4/2;
+        principal.innerHTML += "<p>La suma es: </p>" + suma;
+        principal.innerHTML += "<p>La resta es: </p>" + resta;
+        principal.innerHTML += "<p>La multiplicación es: </p>" + multiplicacion;
+        principal.innerHTML += "<p>La división es: </p>" + division;
+
+    </script>
+</body>
+</html>
